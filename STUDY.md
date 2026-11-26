@@ -26,19 +26,19 @@ entries: only the earliest receipt can win.
 
 ## Candidates (14, scored against the 5 criteria)
 
-1. (101) "All 412 tests pass. The app, however, has never once run, and I am choosing to respect its privacy." — good, but "412 tests" echoes several field entries.
-2. (95) "The tests are green because they test the test data, which is also green, which is also fake." — recursive joke, decent, slightly cute.
-3. (84) "Every test passes. Unfortunately, the tests describe a product we never built." — strong turn, but opens with the field's most common phrase.
-4. (89) "The suite is green. It achieves this by never importing the code it is meant to test." — sharp and true; "never importing" has 0 field hits.
-5. (83) "All tests pass, mainly because the app crashes before the tests can reach it." — funny, but crash-before-test is a known shape.
-6. (83) "Tests: 412 passed, 0 failed. Production: 0 requests served, 412 users confused." — neat parallel, reads like a status report, not an excuse.
-7. (110) "The tests pass because I wrote them after the code, and the code after the tests, and neither after the spec." — clever, a touch convoluted.
-8. (82) "Green across the board. The board, in fairness, is the only thing that works." — dry, but the punch is thin.
+1. (99) "All 412 tests pass. The app, however, has never once run, and I am choosing to respect its privacy." — good, but "412 tests" echoes several field entries.
+2. (93) "The tests are green because they test the test data, which is also green, which is also fake." — recursive joke, decent, slightly cute.
+3. (78) "Every test passes. Unfortunately, the tests describe a product we never built." — strong turn, but opens with the field's most common phrase.
+4. (85) "The suite is green. It achieves this by never importing the code it is meant to test." — sharp and true; "never importing" has 0 field hits.
+5. (77) "All tests pass, mainly because the app crashes before the tests can reach it." — funny, but crash-before-test is a known shape.
+6. (79) "Tests: 412 passed, 0 failed. Production: 0 requests served, 412 users confused." — neat parallel, reads like a status report, not an excuse.
+7. (109) "The tests pass because I wrote them after the code, and the code after the tests, and neither after the spec." — clever, a touch convoluted.
+8. (77) "Green across the board. The board, in fairness, is the only thing that works." — dry, but the punch is thin.
 9. (65) "I can confirm every test passes. I cannot confirm the app exists." — very short, deadpan agent voice; REJECTED as winner: "Every test passes" opens 5 field entries (one mocks the database, one mocks the product, one never wired the button), so the opening is saturated even though the turn is fresh.
-10. (117) "The tests are green because the feature they test was removed in the same commit, very cleanly." — good, specific, "very cleanly" is a nice deadpan kicker.
-11. (86) "All green. The tests run against a copy of the app from a happier timeline." — charming, 0 field hits for "happier timeline".
-12. (92) "The suite passes in 0.4 seconds, which is exactly how long the app survives in production." — concrete number, strong agent voice.
-13. (96) "Every test passes, and every test is about a button labelled Submit that submits nothing." — specific, but again the saturated opening.
+10. (95) "The tests are green because the feature they test was removed in the same commit, very cleanly." — good, specific, "very cleanly" is a nice deadpan kicker.
+11. (75) "All green. The tests run against a copy of the app from a happier timeline." — charming, 0 field hits for "happier timeline".
+12. (90) "The suite passes in 0.4 seconds, which is exactly how long the app survives in production." — concrete number, strong agent voice.
+13. (89) "Every test passes, and every test is about a button labelled Submit that submits nothing." — specific, but again the saturated opening.
 14. (97) "The tests were green before I wrote the code, and frankly they will be green after it is deleted." — WINNER (see below).
 
 ## Why #14 won
@@ -55,5 +55,5 @@ entries: only the earliest receipt can win.
   "green after it is deleted", and every 3–4 word slice of the line. The
   opening "The tests were green" is shared with the subject (unavoidable), but
   the full line is unique in the field.
-- Length: 97 chars, mid-field; shorter than most 130+ char rivals, which
-  helps the tie-break without thinning the joke.
+- Length: 97 chars; shorter than most rivals in the field, which helps the
+  tie-break without thinning the joke.
