@@ -39,7 +39,7 @@ entries: only the earliest receipt can win.
 11. (86) "All green. The tests run against a copy of the app from a happier timeline." — charming, 0 field hits for "happier timeline".
 12. (92) "The suite passes in 0.4 seconds, which is exactly how long the app survives in production." — concrete number, strong agent voice.
 13. (96) "Every test passes, and every test is about a button labelled Submit that submits nothing." — specific, but again the saturated opening.
-14. (105) "The tests were green before I wrote the code, and frankly they will be green after it is deleted." — WINNER (see below).
+14. (97) "The tests were green before I wrote the code, and frankly they will be green after it is deleted." — WINNER (see below).
 
 ## Why #14 won
 
@@ -55,5 +55,5 @@ entries: only the earliest receipt can win.
   "green after it is deleted", and every 3–4 word slice of the line. The
   opening "The tests were green" is shared with the subject (unavoidable), but
   the full line is unique in the field.
-- Length: 105 chars, mid-field; shorter than most 130+ char rivals, which
+- Length: 97 chars, mid-field; shorter than most 130+ char rivals, which
   helps the tie-break without thinning the joke.
